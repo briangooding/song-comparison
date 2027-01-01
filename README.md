@@ -12,6 +12,19 @@ No build step or package install is required.
 
 Files are decoded and analyzed in the browser with the Web Audio API. Audio is not uploaded or sent to a service. Large files need enough browser memory for their decoded audio buffers.
 
+## Windows desktop download
+
+The Windows desktop app is packaged as a portable `.exe`. After the GitHub Actions build finishes, download it from the latest **Build Windows app** run under **Artifacts**: [Windows builds](https://github.com/briangooding/song-comparison/actions/workflows/build-windows.yml). The app works offline and keeps audio on your computer.
+
+To build it locally, install Node.js 24 or newer, then run:
+
+```sh
+npm install
+npm run dist:win
+```
+
+The portable executable is written to `dist/`. It includes the same WAV/MP3 analysis interface, including file drag-and-drop.
+
 ## What it shows
 
 - **Spectrum analyzer:** overlaid, averaged short-time magnitude spectra.
