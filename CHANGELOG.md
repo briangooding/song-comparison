@@ -9,4 +9,5 @@ Notable changes to Signal / Compare are recorded here.
 - Multiple WAV and MP3 file loading with waveform and spectrum overlays.
 - Sample peak, estimated true peak, RMS, RMS-derived VU-style level, LUFS estimate and percentile-based dynamics estimate.
 - Mid/side stereo field visualization and responsive monochrome interface with persistent dark and light themes.
-- README documentation for usage, measurement definitions and limitations.\n- PNG report and CSV measurement exports.
+- README documentation for usage, measurement definitions and limitations.
+- PNG report and CSV measurement exports.
