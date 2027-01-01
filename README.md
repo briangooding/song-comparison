@@ -18,7 +18,7 @@ Files are decoded and analyzed in the browser with the Web Audio API. Audio is n
 - **Waveform:** overlaid mono-summed waveform previews.
 - **Peak and level:** sample peak in dBFS, estimated true peak in dBTP, full-file RMS and an RMS-derived VU-style level.
 - **Loudness:** a per-file integrated loudness estimate in LUFS.
-- **Dynamics:** an estimated block crest factor (loudest 400 ms block RMS relative to gated RMS), shown in dB.
+- **Dynamics:** an estimated 400 ms block-level spread (95th percentile minus 10th percentile), shown in dB.
 - **Stereo field:** a mid/side goniometer-style plot for stereo material. Mono material is plotted as dual mono.
 
 ## Measurement notes
@@ -28,8 +28,8 @@ This is a lightweight visual comparison aid, not a standards-certified loudness 
 - Loudness uses 400 ms blocks, averages channels to mono, applies a -70 dBFS absolute floor and a relative gate 10 LU below the ungated estimate, then applies a -0.691 offset. It does not implement the full ITU-R BS.1770 K-weighting and channel weighting, so treat the LUFS value as an estimate.
 - True peak starts with the sample peak and checks three Catmull–Rom interpolated points between adjacent samples (4× sampling). It is an estimate, not a standards-grade oversampled true-peak detector.
 - RMS is calculated across the complete file after channels are averaged. The VU-style number is RMS +3 dB, a simple display convention rather than a time-constant VU meter.
-- The dynamics figure is the difference between the loudest 400 ms block RMS and gated RMS. It is not EBU R 128 Loudness Range (LRA) or a standardized dynamic-range measurement.
-- The plotted spectrum uses a 2048-sample Hann window and 1024-sample hop, averaged across the file. Its axis is a compact display scale rather than a calibrated logarithmic frequency axis.
+- The DR figure is the difference between the 95th and 10th percentiles of 400 ms block RMS levels. It is a simple dynamics estimate, not EBU R 128 Loudness Range (LRA) or a standardized dynamic-range measurement.
+- The plotted spectrum uses a 2048-sample Hann window at up to 48 evenly spaced positions per file. Its frequency bins are logarithmically spaced from 20 Hz to 20 kHz, while the level axis is a compact display scale.
 - Stereo field points are sampled across the file and plotted from mid (L+R) and side (L−R) components.
 
 ## Compatibility
