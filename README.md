@@ -19,7 +19,8 @@ Files are decoded and analyzed in the browser with the Web Audio API. Audio is n
 - **Peak and level:** sample peak in dBFS, estimated true peak in dBTP, full-file RMS and an RMS-derived VU-style level.
 - **Loudness:** a per-file integrated loudness estimate in LUFS.
 - **Dynamics:** an estimated 400 ms block-level spread (95th percentile minus 10th percentile), shown in dB.
-- **Stereo field:** a mid/side goniometer-style plot for stereo material. Mono material is plotted as dual mono.\n- **Exports:** PNG report with plots and measurements; CSV table with one row per audio file.
+- **Stereo field:** a mid/side goniometer-style plot for stereo material. Mono material is plotted as dual mono.
+- **Exports: PNG report with plots and measurements; CSV table with one row per audio file.
 
 ## Measurement notes
 
