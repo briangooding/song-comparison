@@ -11,4 +11,5 @@ Notable changes to Signal / Compare are recorded here.
 - Mid/side stereo field visualization and responsive monochrome interface with persistent dark and light themes.
 - README documentation for usage, measurement definitions and limitations.
 - PNG report and CSV measurement exports with complete filenames.
-- Full filename labels and per-source ON/OFF inclusion controls.\n- Spectrum x-axis labels at 100 Hz, 500 Hz, 2 kHz, 4 kHz and 10 kHz.
+- Full filename labels and per-source ON/OFF inclusion controls.
+- Spectrum x-axis labels at 100 Hz, 500 Hz, 2 kHz, 4 kHz and 10 kHz.
