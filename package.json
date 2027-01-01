@@ -5,8 +5,9 @@
   "private": true,
   "main": "desktop/main.js",
   "scripts": {
-    "start": "electron .",
-    "dist:win": "electron-builder --win portable"
+    "start": "npm run make:icon && electron .",
+    "dist:win": "npm run make:icon && electron-builder --win portable",
+    "make:icon": "node desktop/create-icon.js"
   },
   "devDependencies": {
     "electron": "45.8.3",
@@ -27,9 +28,12 @@
       "target": [
         {
           "target": "portable",
-          "arch": ["x64"]
+          "arch": [
+            "x64"
+          ]
         }
-      ]
+      ],
+      "icon": "desktop/pear.ico"
     },
     "artifactName": "Signal-Compare-${version}-Windows-${arch}.${ext}"
   }
