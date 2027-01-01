@@ -15,7 +15,7 @@ Files are decoded and analyzed in the browser with the Web Audio API. Audio is n
 ## What it shows
 
 - **Spectrum analyzer:** overlaid, averaged short-time magnitude spectra.
-- **Waveform:** overlaid mono-summed waveform previews. Drag across the plot to zoom into a time section shared proportionally across files; use **Reset zoom** or double-click to return to the full view.
+- **Waveform:** overlaid mono-summed waveform previews. Drag across the plot to zoom to a section shared proportionally across files; use **Reset zoom** or double-click to return to the full view.
 - **Peak and level:** sample peak in dBFS, estimated true peak in dBTP, full-file RMS and an RMS-derived VU-style level.
 - **Loudness:** a per-file integrated loudness estimate in LUFS.
 - **Dynamics:** an estimated 400 ms block-level spread (95th percentile minus 10th percentile), shown in dB.
