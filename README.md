@@ -38,6 +38,6 @@ Requires a modern desktop or mobile browser with Web Audio API support and a bro
 
 ## Development
 
-The app is a single static `index.html` file with no external runtime dependencies. There is no automated test suite currently. A basic manual check is to load representative mono and stereo WAV/MP3 files, confirm that each source receives a distinct color and updates all plots/readouts, remove a source, clear all sources, and try an unsupported or malformed audio file to check the error message. Resize the page to check the responsive layout.
+The app is a single static `index.html` file with no external runtime dependencies. Use the sun/moon control in the header to switch between dark and light themes; the choice is saved in browser local storage. There is no automated test suite currently. A basic manual check is to load representative mono and stereo WAV/MP3 files, confirm that each source receives a distinct color and updates all plots/readouts, remove a source, clear all sources, and try an unsupported or malformed audio file to check the error message. Resize the page to check the responsive layout.
 
 See [CHANGELOG.md](CHANGELOG.md) for release notes.
