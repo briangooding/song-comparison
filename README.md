@@ -8,7 +8,7 @@ No build step or package install is required.
 
 1. Clone or download this repository.
 2. Open `index.html` in a current browser. If your browser restricts local-file access, serve the folder with any static file server and open its local URL.
-3. Select **Add audio** and choose two or more WAV or MP3 files. Use **×** on a source to remove it, or **Clear all** to reset.
+3. Select **Add audio** and choose two or more WAV or MP3 files. Use **ON/OFF** on a source to toggle it into or out of the comparison while keeping it loaded; use **×** to remove it, or **Clear all** to reset. Full filenames are shown in source cards, chart legends and result rows.
 
 Files are decoded and analyzed in the browser with the Web Audio API. Audio is not uploaded or sent to a service. Large files need enough browser memory for their decoded audio buffers.
 
