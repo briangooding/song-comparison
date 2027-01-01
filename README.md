@@ -14,7 +14,7 @@ Files are decoded and analyzed in the browser with the Web Audio API. Audio is n
 
 ## Windows desktop download
 
-The Windows desktop app is packaged as a portable `.exe`. After the GitHub Actions build finishes, download it from the latest **Build Windows app** run under **Artifacts**: [Windows builds](https://github.com/briangooding/song-comparison/actions/workflows/build-windows.yml). The app works offline and keeps audio on your computer.
+The Windows desktop app is packaged as a standalone portable `.exe` with a pear app icon; it does not install Electron separately. After the GitHub Actions build finishes, download it from the latest **Build Windows app** run under **Artifacts**: [Windows builds](https://github.com/briangooding/song-comparison/actions/workflows/build-windows.yml). The app works offline and keeps audio on your computer.
 
 To build it locally, install Node.js 24 or newer, then run:
 
