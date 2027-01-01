@@ -1,0 +1,36 @@
+{
+  "name": "signal-compare",
+  "version": "1.0.0",
+  "description": "Local audio reference analysis for WAV and MP3 files",
+  "private": true,
+  "main": "desktop/main.js",
+  "scripts": {
+    "start": "electron .",
+    "dist:win": "electron-builder --win portable"
+  },
+  "devDependencies": {
+    "electron": "45.8.3",
+    "electron-builder": "26.18.0"
+  },
+  "build": {
+    "appId": "com.briangooding.signalcompare",
+    "productName": "Signal Compare",
+    "files": [
+      "index.html",
+      "desktop/main.js",
+      "package.json"
+    ],
+    "directories": {
+      "output": "dist"
+    },
+    "win": {
+      "target": [
+        {
+          "target": "portable",
+          "arch": ["x64"]
+        }
+      ]
+    },
+    "artifactName": "Signal-Compare-${version}-Windows-${arch}.${ext}"
+  }
+}
