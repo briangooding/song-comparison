@@ -6,7 +6,7 @@ Notable changes to Signal / Compare are recorded here.
 
 ### Added
 - Pear logo and WAV/MP3 file drag-and-drop loading.
-- Portable Windows desktop app packaged as a downloadable executable through GitHub Actions.
+- Standalone portable Windows executable with a pear app icon, packaged as a downloadable artifact through GitHub Actions.
 - Redraw chart canvases immediately when switching between dark and light themes.
 - Drag-select zoom for the waveform overlay, with reset button and double-click reset.
 - First release of the local browser audio comparison interface.
