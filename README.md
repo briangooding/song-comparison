@@ -30,7 +30,7 @@ This is a lightweight visual comparison aid, not a standards-certified loudness 
 - True peak starts with the sample peak and checks three Catmull–Rom interpolated points between adjacent samples (4× sampling). It is an estimate, not a standards-grade oversampled true-peak detector.
 - RMS is calculated across the complete file after channels are averaged. The VU-style number is RMS +3 dB, a simple display convention rather than a time-constant VU meter.
 - The DR figure is the difference between the 95th and 10th percentiles of 400 ms block RMS levels. It is a simple dynamics estimate, not EBU R 128 Loudness Range (LRA) or a standardized dynamic-range measurement.
-- The plotted spectrum uses a 2048-sample Hann window at up to 48 evenly spaced positions per file. Its frequency bins are logarithmically spaced from 20 Hz to 20 kHz, while the level axis is a compact display scale.
+- The plotted spectrum uses a 2048-sample Hann window at up to 48 evenly spaced positions per file. Its frequency bins are logarithmically spaced from 20 Hz to 20 kHz, with labeled 100 Hz, 500 Hz, 2 kHz, 4 kHz and 10 kHz ticks; the level axis is a compact display scale.
 - Stereo field points are sampled across the file and plotted from mid (L+R) and side (L−R) components.
 
 ## Compatibility
