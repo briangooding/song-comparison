@@ -5,6 +5,7 @@ Notable changes to Signal / Compare are recorded here.
 ## [Unreleased]
 
 ### Added
+- Redraw chart canvases immediately when switching between dark and light themes.
 - Drag-select zoom for the waveform overlay, with reset button and double-click reset.
 - First release of the local browser audio comparison interface.
 - Multiple WAV and MP3 file loading with waveform and spectrum overlays.
