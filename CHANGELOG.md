@@ -5,6 +5,7 @@ Notable changes to Signal / Compare are recorded here.
 ## [Unreleased]
 
 ### Added
+- Drag-select zoom for the waveform overlay, with reset button and double-click reset.
 - First release of the local browser audio comparison interface.
 - Multiple WAV and MP3 file loading with waveform and spectrum overlays.
 - Sample peak, estimated true peak, RMS, RMS-derived VU-style level, LUFS estimate and percentile-based dynamics estimate.
